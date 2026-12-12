@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 780">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111827" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="780" fill="#ffffff"/>
+
+  <text x="700" y="68" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" text-anchor="middle" fill="#111827">Why $0.10 + $0.20 Isn't Always $0.30</text>
+  <text x="700" y="108" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle" fill="#4b5563">What happens inside the computer when it adds decimal numbers</text>
+  <text x="700" y="140" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#6b7280">Same addition. Two different number types.</text>
+
+  <!-- Row A: double -->
+  <text x="80" y="180" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ea580c">double — approximate</text>
+  <rect x="80" y="198" width="260" height="130" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="210" y="270" font-family="monospace" font-size="25" text-anchor="middle" fill="#111827">0.10 + 0.20</text>
+
+  <line x1="360" y1="263" x2="560" y2="263" stroke="#111827" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="460" y="232" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#4b5563">binary can't store</text>
+  <text x="460" y="252" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#4b5563">0.1 exactly</text>
+
+  <rect x="580" y="176" width="620" height="180" rx="14" fill="#ffffff" stroke="#ea580c" stroke-width="3"/>
+  <text x="890" y="260" font-family="monospace" font-size="27" font-weight="700" text-anchor="middle" fill="#ea580c">$0.30000000000000004</text>
+  <text x="890" y="305" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#ea580c">tiny error creeps in</text>
+
+  <line x1="60" y1="385" x2="1340" y2="385" stroke="#e5e7eb" stroke-width="2"/>
+
+  <!-- Row B: decimal -->
+  <text x="80" y="422" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#16a34a">decimal — exact</text>
+  <rect x="80" y="440" width="260" height="130" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="210" y="512" font-family="monospace" font-size="25" text-anchor="middle" fill="#111827">0.10 + 0.20</text>
+
+  <line x1="360" y1="505" x2="560" y2="505" stroke="#111827" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="460" y="474" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#4b5563">stored exactly,</text>
+  <text x="460" y="494" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#4b5563">digit by digit</text>
+
+  <rect x="580" y="418" width="360" height="170" rx="14" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
+  <text x="760" y="498" font-family="monospace" font-size="42" font-weight="700" text-anchor="middle" fill="#16a34a">$0.30</text>
+  <text x="760" y="548" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#16a34a">exact, every time</text>
+
+  <line x1="100" y1="650" x2="1300" y2="650" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="700" y="690" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" fill="#374151">double is fast and fine for most ordinary math.</text>
+  <text x="700" y="722" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" fill="#374151">decimal exists so money math comes out exact, every time.</text>
+</svg>
