@@ -1,5 +1,5 @@
-Ever wonder how the same app can run on Windows, Mac, and Linux without being rewritten for each one?
+Ever wonder how the same app runs on Windows, Mac, and Linux without a rewrite?
 
-Your code isn't translated straight into one computer's language. It's compiled once into a universal format. Then, on whichever machine runs it, a small built-in translator turns that into real action.
+Your code is compiled once into a universal format. A small built-in translator then turns that into action on whichever machine runs it.
 
 Write once. Run anywhere.
