@@ -44,6 +44,7 @@
 ## Public content
 | Date | Topic | Platform | URL | Accuracy checked |
 |---|---|---|---|---|
+| 2026-12-12 | How compiled code runs on any machine (SDK → universal format → runtime) | X, LinkedIn | Drafted, not yet posted — see `content/2026-12-12-lesson-01-write-once-run-anywhere/` | Yes — based on Lesson 1 concepts the user demonstrated understanding of |
 
 ## Next session
 - Lesson: Month 1, Module 2 — Types and expressions

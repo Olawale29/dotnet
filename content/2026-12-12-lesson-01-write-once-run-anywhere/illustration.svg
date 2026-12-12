@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1470">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111827" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="1470" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="700" y="85" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" text-anchor="middle" fill="#111827">Write Once. Run Anywhere.</text>
+  <text x="700" y="130" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#4b5563">What actually happens when the same program runs on different computers</text>
+
+  <!-- Document icon box -->
+  <rect x="60" y="650" width="260" height="200" rx="14" fill="#eef2ff" stroke="#111827" stroke-width="2.5"/>
+  <path d="M100,680 h120 l30,30 v110 h-150 z" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <path d="M220,680 v30 h30 z" fill="#c7d2fe" stroke="#111827" stroke-width="2"/>
+  <line x1="120" y1="745" x2="220" y2="745" stroke="#9ca3af" stroke-width="4"/>
+  <line x1="120" y1="770" x2="220" y2="770" stroke="#9ca3af" stroke-width="4"/>
+  <line x1="120" y1="795" x2="190" y2="795" stroke="#9ca3af" stroke-width="4"/>
+  <text x="190" y="890" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#111827">Your Code</text>
+
+  <!-- Arrow: document -> universal -->
+  <line x1="330" y1="750" x2="420" y2="750" stroke="#111827" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="375" y="725" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#4b5563">translated</text>
+
+  <!-- Universal format box -->
+  <rect x="430" y="630" width="300" height="240" rx="18" fill="#2563eb"/>
+  <circle cx="580" cy="700" r="30" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <ellipse cx="580" cy="700" rx="30" ry="12" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <line x1="580" y1="670" x2="580" y2="730" stroke="#ffffff" stroke-width="2"/>
+  <text x="580" y="780" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#ffffff">Universal</text>
+  <text x="580" y="812" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#ffffff">Instructions</text>
+  <text x="580" y="900" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#6b7280">(engineers call this "IL")</text>
+
+  <!-- Branch note -->
+  <text x="1050" y="560" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#4b5563">a small local helper turns it into</text>
+  <text x="1050" y="586" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#4b5563">real action, on each machine</text>
+
+  <!-- Arrows: universal -> 3 devices -->
+  <line x1="730" y1="680" x2="900" y2="320" stroke="#111827" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="730" y1="750" x2="900" y2="750" stroke="#111827" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="730" y1="820" x2="900" y2="1180" stroke="#111827" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Device 1: Windows -->
+  <rect x="900" y="230" width="300" height="180" rx="14" fill="#ffffff" stroke="#111827" stroke-width="2.5"/>
+  <rect x="930" y="260" width="240" height="100" rx="6" fill="#f3f4f6" stroke="#111827" stroke-width="2"/>
+  <rect x="1030" y="360" width="40" height="18" fill="#111827"/>
+  <line x1="1005" y1="378" x2="1095" y2="378" stroke="#111827" stroke-width="4"/>
+  <text x="1050" y="450" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#111827">Windows PC</text>
+
+  <!-- Device 2: Mac -->
+  <rect x="900" y="660" width="300" height="180" rx="14" fill="#ffffff" stroke="#111827" stroke-width="2.5"/>
+  <rect x="930" y="690" width="240" height="100" rx="6" fill="#f3f4f6" stroke="#111827" stroke-width="2"/>
+  <rect x="1030" y="790" width="40" height="18" fill="#111827"/>
+  <line x1="1005" y1="808" x2="1095" y2="808" stroke="#111827" stroke-width="4"/>
+  <text x="1050" y="880" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#111827">Mac</text>
+
+  <!-- Device 3: Linux server -->
+  <rect x="900" y="1090" width="300" height="180" rx="14" fill="#ffffff" stroke="#111827" stroke-width="2.5"/>
+  <rect x="930" y="1120" width="240" height="100" rx="6" fill="#f3f4f6" stroke="#111827" stroke-width="2"/>
+  <rect x="1030" y="1220" width="40" height="18" fill="#111827"/>
+  <line x1="1005" y1="1238" x2="1095" y2="1238" stroke="#111827" stroke-width="4"/>
+  <text x="1050" y="1310" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#111827">Linux Server</text>
+
+  <!-- Footer -->
+  <line x1="100" y1="1360" x2="1300" y2="1360" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="700" y="1398" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle" fill="#374151">Your code is translated once into a universal format, not straight into one computer's language.</text>
+  <text x="700" y="1430" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle" fill="#374151">That is why the same build runs on a laptop and on a server, with nothing rewritten.</text>
+</svg>
