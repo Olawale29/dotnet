@@ -50,6 +50,7 @@
 |---|---|---|---|---|
 | 2026-12-12 | How compiled code runs on any machine (SDK → universal format → runtime) | X, LinkedIn | Posted — see `content/2026-12-12-lesson-01-write-once-run-anywhere/` | Yes — based on Lesson 1 concepts the user demonstrated understanding of |
 | 2026-12-12 | Why $0.10 + $0.20 isn't always $0.30 (decimal vs double for money) | X, LinkedIn | Drafted, not yet posted — see `content/2026-12-12-lesson-02-decimal-vs-double/` | Yes — based on Lesson 2 exercise, where the user correctly used `decimal` throughout |
+| 2026-12-15 | A PIN lockout bug hiding in one word: while vs do-while | X, LinkedIn | Drafted, not yet posted — see `content/2026-12-15-lesson-03-while-vs-do-while/` | Yes — based on Lesson 3 exercise and the loop-choice discussion the user reasoned through correctly |
 
 ## Next session
 - Lesson: Month 1, Module 3, Lesson 2 — Methods (parameters, return values, overloading)
