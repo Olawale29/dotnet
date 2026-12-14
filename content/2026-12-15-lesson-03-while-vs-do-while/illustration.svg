@@ -7,12 +7,12 @@
 
   <rect x="0" y="0" width="1400" height="780" fill="#ffffff"/>
 
-  <text x="700" y="68" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle" fill="#111827">One Word Can Lock Someone Out — Or Not</text>
+  <text x="700" y="68" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" text-anchor="middle" fill="#111827">One Word Can Lock Someone Out, Or Not</text>
   <text x="700" y="108" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle" fill="#4b5563">A 3-attempt PIN lockout, built two slightly different ways</text>
   <text x="700" y="140" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="19" text-anchor="middle" fill="#6b7280">Same goal. Two loops that check at different moments.</text>
 
   <!-- Row A: while -->
-  <text x="80" y="180" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#16a34a">while — checks before running</text>
+  <text x="80" y="180" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#16a34a">while: checks before running</text>
   <rect x="80" y="198" width="340" height="130" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
   <text x="250" y="255" font-family="monospace" font-size="19" text-anchor="middle" fill="#111827">while (attempts</text>
   <text x="250" y="282" font-family="monospace" font-size="19" text-anchor="middle" fill="#111827">&lt; max) { ... }</text>
@@ -29,14 +29,14 @@
   <line x1="60" y1="385" x2="1340" y2="385" stroke="#e5e7eb" stroke-width="2"/>
 
   <!-- Row B: do-while -->
-  <text x="80" y="422" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ea580c">do-while — runs before checking</text>
+  <text x="80" y="422" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ea580c">do-while: runs before checking</text>
   <rect x="80" y="440" width="340" height="130" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
   <text x="250" y="497" font-family="monospace" font-size="19" text-anchor="middle" fill="#111827">do { ... } while</text>
   <text x="250" y="524" font-family="monospace" font-size="19" text-anchor="middle" fill="#111827">(attempts &lt; max);</text>
 
   <line x1="440" y1="505" x2="620" y2="505" stroke="#111827" stroke-width="2.5" marker-end="url(#arrow)"/>
   <text x="530" y="474" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#4b5563">already at max?</text>
-  <text x="530" y="494" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#4b5563">doesn't matter yet —</text>
+  <text x="530" y="494" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#4b5563">doesn't matter yet,</text>
   <text x="530" y="514" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" fill="#4b5563">runs anyway</text>
 
   <rect x="640" y="418" width="560" height="180" rx="14" fill="#ffffff" stroke="#ea580c" stroke-width="3"/>
@@ -45,6 +45,6 @@
   <text x="920" y="567" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#4b5563">wrong tool for this job</text>
 
   <line x1="100" y1="650" x2="1300" y2="650" stroke="#e5e7eb" stroke-width="2"/>
-  <text x="700" y="690" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" fill="#374151">Neither loop is "wrong" on its own — do-while is right when you genuinely need the body to run once.</text>
+  <text x="700" y="690" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" fill="#374151">Neither loop is "wrong" on its own. do-while is right when you genuinely need the body to run once.</text>
   <text x="700" y="722" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" fill="#374151">But for a hard attempt limit, that one-word difference decides whether the limit actually holds.</text>
 </svg>
